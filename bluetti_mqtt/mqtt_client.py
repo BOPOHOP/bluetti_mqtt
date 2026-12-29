@@ -311,6 +311,18 @@ NORMAL_DEVICE_FIELDS = {
             'name': 'Time Control',
         }
     ),
+    'grid_max_charge_current': MqttFieldConfig(
+        type=MqttFieldType.NUMERIC,
+        setter=True,
+        advanced=False,
+        home_assistant_extra={
+            'name': 'Grid Max Charge Current',
+            'step': 1,
+            'min': 1,
+            'max': 15,
+            'unit_of_measurement': 'A',
+        }
+    ),
     'battery_range_start': MqttFieldConfig(
         type=MqttFieldType.NUMERIC,
         setter=True,

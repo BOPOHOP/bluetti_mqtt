@@ -100,6 +100,7 @@ class EP500P(BluettiDevice):
         self.struct.add_bool_field('ac_output_on', 3007)
         self.struct.add_bool_field('dc_output_on', 3008)
         self.struct.add_bool_field('grid_charge_on', 3011)
+        self.struct.add_uint_field('grid_max_charge_current', 3019)
         self.struct.add_bool_field('time_control_on', 3013)
         self.struct.add_uint_field('battery_range_start', 3015)
         self.struct.add_uint_field('battery_range_end', 3016)
